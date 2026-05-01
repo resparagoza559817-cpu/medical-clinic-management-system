@@ -20,6 +20,11 @@
                     <x-nav-link :href="route('doctors.index')" :active="request()->routeIs('doctors.*')">
                         {{ __('Doctor Manager') }}
                     </x-nav-link>
+                    <!-- Task 3: Appointment Link -->
+                    <x-nav-link :href="route('appointments.create')" :active="request()->routeIs('appointments.*')">
+                        {{ __('Book Appointment') }}
+                    </x-nav-link>
+                    <!-- Task 4: Resource Hub Link -->
                     <x-nav-link :href="route('inventory.index')" :active="request()->routeIs('inventory.*')">
                         {{ __('Resource Hub') }}
                     </x-nav-link>
